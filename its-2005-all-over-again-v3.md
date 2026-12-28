@@ -26,7 +26,7 @@ The objection wasn't entirely missing. Actually, it was in the same issue of the
 
 **Two: oh btw the money shrank if you waited.** Under Medicare, the maximum fell with the start year: $44,000 for anyone starting in 2011 or 2012, down to $24,000 for a 2014 start.<sup>[6](#fn6)</sup> Medicaid kept the full $63,750 to its 2016 deadline.
 
-**Three: same law, new inverse sign.** Section 1848(a)(7) of the Social Security Act sets the fee schedule for a physician who is not a meaningful EHR user at 99 percent for 2015, 98 percent for 2016, and 97 percent for 2017 and 2018, and retains the authority to cut another point per year if fewer than three quarters of us comply.<sup>[7](#fn7)</sup> Six years from "here is $44,000" to "we are keeping three percent."
+**Three: same law, new inverse sign.** Section 1848(a)(7) of the Social Security Act sets the fee schedule for a physician who is not a meaningful EHR user at 99 percent for 2015, 98 percent for 2016, and 97 percent for 2017 and 2018, and retains the authority to cut another point in 2018 if fewer than three quarters of us comply.<sup>[7](#fn7)</sup> Six years from "here is $44,000" to "we are keeping three percent."
 
 Nothing new was passed as the penalty and the incentive were written into the same 2009 statute. We'd only read the first half (if we'd read anything).
 
@@ -36,7 +36,7 @@ There's also a hardship exception in that section, and I find it the saddest thi
 
 **Five: the stakes.** By the 2022 performance year the adjustment was plus or minus 9 percent, and a required reporter who simply declined took the full minus nine.<sup>[10](#fn10)</sup> Budget neutrality makes it lopsided: the penalty is certain and the bonus is a residual funded out of other people's penalties.
 
-**Six, which again nobody voted for.** In 2017, in my neck of the woods, Dr. Konopka, 84 years old, gave up her New Hampshire license after 46 years in solo practice. Around 300 patients, $50 a visit, no computer, out of the insurance system entirely. Part of the state's case was that her lack of computer skills prevented her from using the mandatory electronic drug monitoring program.<sup>[11](#fn11)</sup>
+**Six, which again nobody voted for.** In 2017, in my neck of the woods, Dr. Konopka, 84 years old, gave up her New Hampshire license after decades in practice. Around 300 patients, $50 a visit, no computer, out of the insurance system entirely. Part of the state's case was that her lack of computer skills prevented her from using the mandatory electronic drug monitoring program.<sup>[11](#fn11)</sup>
 
 Her case was not clean, and anyone who looks her up will find that out in about ninety seconds. The complaints started with a seven-year-old asthma patient and dosing left to the parents, four more followed, and she was prescribing opioids for chronic pain with her prescribing among the allegations.<sup>[11](#fn11)</sup> She doesn't make a good martyr, but she doesn't need to, because the medicine wasn't the point.
 
@@ -64,7 +64,7 @@ Then Lo, somebody put a phone on the desk and the note wrote itself in sixty-two
 
 Ambient scribes do reduce cognitive load and burnout.<sup>[17](#fn17)</sup> This is the first tool in twenty years that gives time back to the patient instead of taking it. I look at his face. I catch the thing he almost said. The screen goes dark and the room is a room again. If the EHR pulled us out of the encounter, ambient AI pushes us back into it, and it does that without asking the patient to accept a worse doctor. I don't know of a better argument any health technology has made in my working life.
 
-For sure, the burnout studies are mostly of clinicians who volunteered for the thing, and these systems sometimes write things that were never said.<sup>[29](#fn29)</sup> The one randomized trial so far has showed that of two scribes, one cut note time by 9.5 percent and the other didn't reach significance, and the physicians still caught errors. As far as I know, nobody has studied the effect AI verboseness has on note readers. When I said the note was good, I didn't mean that it couldn't be better.
+For sure, the burnout studies are mostly of clinicians who volunteered for the thing, and these systems sometimes write things that were never said.<sup>[29](#fn29)</sup> In one randomized trial of two scribes, one cut note time by 9.5 percent and the other didn't reach significance, and the physicians still caught errors. As far as I know, nobody has studied the effect AI verboseness has on note readers. When I said the note was good, I didn't mean that it couldn't be better.
 
 ## The check that has to clear
 
@@ -116,7 +116,7 @@ Her summary is that the horse is already out of the barn, that what policymakers
 
 A human scribe hears and forgets. A recording is a durable object, and its deletion is a promise. Retention windows are contract terms. Contract terms get renegotiated at renewal.
 
-A legal analysis in *NEJM AI* lays it out: ambient recordings fall under state wiretapping and eavesdropping statutes independent of HIPAA, deidentified recordings still carry identifiable voice biomarkers, and retention and deletion are governed by *vendor contract terms*.<sup>[30](#fn30)</sup> Not by law. HIPAA sets no retention period. State law is only a floor. Retention and deletion are governed by the contract your employer signed, which you have not read, and which will be renegotiated at renewal.
+A legal analysis in *NEJM AI* lays out the consent part: ambient recordings fall under state wiretapping and eavesdropping statutes independent of HIPAA.<sup>[30](#fn30)</sup> Taking the name off doesn't fix it, because the voice itself identifies the patient, and the companies building voice biomarkers say so themselves.<sup>[32](#fn32)</sup> Then there's how long it's kept. HIPAA sets no retention period for medical records. State law is only a floor. What HIPAA does want is a contract that has the vendor return or destroy the data when the deal ends, "if feasible."<sup>[33](#fn33)</sup> Microsoft says it keeps Dragon Copilot audio for up to 90 days.<sup>[34](#fn34)</sup> The rest is *vendor contract terms*, in the contract your employer signed, which you have not read, and which will be renegotiated at renewal.
 
 The recording isn't the same object as your note, either. Your note is curated. You chose every word, you left things out on purpose, and the patient knows a note is being written. The audio is uncurated. It has what the patient said before she thought better of it, the tremor, the things you deliberately kept out of the chart because you judged it didn't belong there--because they didn't. That was the one part of the visit that could never be reconstructed from the record.
 
@@ -140,13 +140,15 @@ Here it is in the government's own words, from the CY2027 Physician Fee Schedule
 
 CMS goes on to ask how these tools have affected the resource costs of primary care practice, and how to develop a comprehensive and consistent approach to payment for technology-enabled care.<sup>[25](#fn25)</sup>
 
-Twenty-five percent penetration, an agency citing productivity data, a question about how to pay for it. And the citation CMS uses for the productivity claim is Holmgren, whose lead author says the open question is whether the gain is services or coding.<sup>[21](#fn21)</sup> An agency building payment policy on a number the number's own authors declined to stand behind. We have seen that before, in September 2005.
+Twenty-five percent penetration, an agency citing productivity data, a question about how to pay for it. And the citation CMS uses for the productivity claim is Holmgren, whose lead author says the open question is whether the gain is services or coding.<sup>[21](#fn21)</sup> An agency building payment policy on a number whose own authors can't yet say what it means. We have seen that before, in September 2005.
 
-Comments close 14SEP2026. Ironic? Prophetic? Astrologic? Fatalistic? Numerologic? No, just the US legal cycle. But it's still happening.
+Comments closed 14SEP2026. Ironic? Prophetic? Astrologic? Fatalistic? Numerologic? No, just the US legal cycle. But it's still happening.
 
 And guess what? The scoring vehicle is in there too:
 
 > …we are proposing the traditional MIPS reporting option would be sunset and that MVPs will be the only reporting option for MIPS beginning with the CY 2029 performance period/2031 MIPS payment year.<sup>[26](#fn26)</sup>
+
+In November they finalized it, two years later than proposed: 2031.<sup>[31](#fn31)</sup>
 
 Alongside it, the continued push toward FHIR-based digital quality measures.<sup>[26](#fn26)</sup> A digital quality measure is computed from a data stream rather than attested by a human. Right now the stream is the chart.
 
@@ -222,6 +224,14 @@ S.D.G.
 
 <a name="fn28"></a>28. Rotenstein LS, Holmgren AJ, Thombley R, et al. [Changes in Clinician Time Expenditure and Visit Quantity With Adoption of Artificial Intelligence-Powered Scribes](https://doi.org/10.1001/jama.2026.2253). *JAMA* 2026;335(16):1408.
 
-<a name="fn29"></a>29. The trial: Lukac P, Turner W, Vangala S, et al. [Ambient AI Scribes in Clinical Practice: A Randomized Trial](https://doi.org/10.1056/AIoa2501000). *NEJM AI* 2025;2(12). Errors and mixed results: [Elias et al.](https://doi.org/10.1056/aip2500788), *NEJM AI* 2025;2(11); [Yadav and Longhurst](https://doi.org/10.1056/aie2500020), *NEJM AI* 2025;2(3); [Liu et al.](https://doi.org/10.1056/AIoa2400659), *NEJM AI* 2024, from Atrium Health. Burnout in volunteers: [Olson et al.](https://doi.org/10.1001/jamanetworkopen.2025.34976), *JAMA Netw Open* 2025;8(10):e2534976; [Shah et al.](https://doi.org/10.1093/jamia/ocae295), *JAMIA* 2025;32(2):375-80.
+<a name="fn29"></a>29. The trial: Lukac P, Turner W, Vangala S, et al. [Ambient AI Scribes in Clinical Practice: A Randomized Trial](https://doi.org/10.1056/AIoa2501000). *NEJM AI* 2025;2(12). Two more randomized trials: Afshar M, Baumann MR, Resnik F, et al. [A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being](https://doi.org/10.1056/aioa2500945). *NEJM AI* 2025;2(12); Chowdhury A, Casey M, Wilson J, et al. [Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies' impact on physician burnout](https://doi.org/10.1093/jamia/ocag018). *JAMIA* 2026;33(5):990-999. Errors and mixed results: [Elias et al.](https://doi.org/10.1056/aip2500788), *NEJM AI* 2025;2(11); [Yadav and Longhurst](https://doi.org/10.1056/aie2500020), *NEJM AI* 2025;2(3); [Liu et al.](https://doi.org/10.1056/AIoa2400659), *NEJM AI* 2024, from Atrium Health. Burnout in volunteers: [Olson et al.](https://doi.org/10.1001/jamanetworkopen.2025.34976), *JAMA Netw Open* 2025;8(10):e2534976; [Shah et al.](https://doi.org/10.1093/jamia/ocae295), *JAMIA* 2025;32(2):375-80.
 
 <a name="fn30"></a>30. Anderson TN, Sinha MS, Cohen IG, Jones RL. [Ambient AI in Clinical Practice: The Legal Landscape of Recording Consent Requirements](https://doi.org/10.1056/AIp2600203). *NEJM AI* 2026;3(6).
+
+<a name="fn31"></a>31. CMS, [CY 2027 Medicare Physician Fee Schedule Final Rule fact sheet](https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-final-rule) (CMS-1848-F), 4 Nov 2026. The two-year delay: [AAMC summary](https://www.aamc.org/advocacy-policy/washington-highlights/cms-releases-cy27-medicare-physician-fee-schedule-and-quality-payment-program-final-rule).
+
+<a name="fn32"></a>32. Yuhan A, Swain S, Zhao R, Ramos J, Rameau A. [The epistemic economy of vocal biomarker startups](https://doi.org/10.3389/fdgth.2026.1895383). *Front Digit Health* 2026;8:1895383. Interviews with eleven startups.
+
+<a name="fn33"></a>33. HHS, [HIPAA and medical record retention](https://www.hhs.gov/hipaa/for-professionals/faq/580/does-hipaa-require-covered-entities-to-keep-medical-records-for-any-period/index.html) and [Business Associate Contracts](https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html).
+
+<a name="fn34"></a>34. Microsoft, [Frequently asked questions about Dragon Copilot](https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/about/faqs).
