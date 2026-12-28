@@ -118,7 +118,11 @@ A human scribe hears and forgets. A recording is a durable object, and its delet
 
 There are two separate problems here. The first is permission to record. A legal analysis in *NEJM AI* lays it out: ambient recordings fall under state wiretapping and eavesdropping statutes, so following HIPAA doesn't settle consent.<sup>[30](#fn30)</sup> Taking the name off doesn't fix it, because the voice itself identifies the patient. At least, that's what the very companies building voice biomarkers say.<sup>[32](#fn32)</sup>
 
-The second is how long they keep it. HIPAA protects the recording but sets no retention period. State law is only a floor. What HIPAA does want is a contract that has the vendor return or destroy the data when the deal ends, "if feasible."<sup>[33](#fn33)</sup> Microsoft says it keeps Dragon Copilot audio for up to 90 days.<sup>[34](#fn34)</sup> The rest is *vendor contract terms*, in the contract your employer signed, which you have not read, and which will be renegotiated at renewal.
+The second is how long they keep it. HIPAA protects the recording but sets no retention period. State law is only a floor. What HIPAA does want is a contract that has the vendor return or destroy the data when the deal ends, "if feasible."<sup>[33](#fn33)</sup> Microsoft says it keeps Dragon Copilot audio for up to 90 days.<sup>[34](#fn34)</sup> Abridge doesn't publish its terms at all.<sup>[35](#fn35)</sup> The rest is *vendor contract terms*, in the contract your employer signed, which you have not read, and which will be renegotiated at renewal.
+
+And that's just the recording. What about everything they can count in it? How long you paused. How many times vaccines came up. Whether you raised the advance directive, and how many times. Is that metadata? Medical data? The law professors who sorted out scribe data list four kinds: audio, transcript, draft note, and final note.<sup>[35](#fn35)</sup> Counts of stuff in the recording aren't on their list.
+
+People are already thinking about using them. One group has built a tool that listens to visits and gives clinicians feedback on things like interruptions. A scientist they interviewed wanted to know how many silences there were and how long they lasted, and the authors suggest learning from call centers.<sup>[36](#fn36)</sup> Another paper wants the transcripts used to audit us, and warns that without a firewall it slides into workplace surveillance.<sup>[37](#fn37)</sup> And if the count ends up in your performance evaluation, HHS says the patient may have no right to see it.<sup>[38](#fn38)</sup>
 
 The recording isn't the same object as your note, either. Your note is curated. You chose every word, you left things out on purpose, and the patient knows a note is being written. The audio is uncurated. It has what the patient said before she thought better of it, the tremor, the things you deliberately kept out of the chart because you judged it didn't belong there--because they didn't. That was the one part of the visit that could never be reconstructed from the record.
 
@@ -237,3 +241,11 @@ S.D.G.
 <a name="fn33"></a>33. HHS, [HIPAA and medical record retention](https://www.hhs.gov/hipaa/for-professionals/faq/580/does-hipaa-require-covered-entities-to-keep-medical-records-for-any-period/index.html) and [Business Associate Contracts](https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html).
 
 <a name="fn34"></a>34. Microsoft, [Frequently asked questions about Dragon Copilot](https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/about/faqs).
+
+<a name="fn35"></a>35. Gerke S, Simon DA. [Privacy Considerations of Artificial Intelligence Scribes](https://doi.org/10.1056/AIpc2501401). *NEJM AI* 2026;3(6). [Free author copy](https://zenodo.org/records/20693120).
+
+<a name="fn36"></a>36. Diaz CM, Reed KL, Barnes LE, et al. [Implementing artificial intelligence (AI)-supported communication tools in healthcare: System-level perspectives](https://doi.org/10.1177/20552076261464754). *Digit Health* 2026;12:20552076261464754.
+
+<a name="fn37"></a>37. Misrai V, Bruchon A, Dasgupta P, et al. [Using ambient AI in clinical consultations: reframing policy around clinical audit and patient safety](https://doi.org/10.3389/fdgth.2026.1918841). *Front Digit Health* 2026;8:1918841.
+
+<a name="fn38"></a>38. HHS, [What personal health information do individuals have a right under HIPAA to access?](https://www.hhs.gov/hipaa/for-professionals/faq/2042/what-personal-health-information-do-individuals/index.html)
