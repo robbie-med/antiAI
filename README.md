@@ -16,7 +16,6 @@ receipts tool (numbered footnotes).
 antiAI/
 ├── README.md            # this file
 ├── receipts.json        # 27 references, structured (machine-readable)
-├── receipts.html        # self-contained receipts page (the web tool shell)
 ├── scripts/
 │   ├── build_receipts.py         # parse essay → receipts.json
 │   └── build_receipts_page.py    # receipts.json → receipts.html
@@ -57,6 +56,6 @@ python3 scripts/backport_html_to_md.py   # first: pull in any edits made to inde
 python3 scripts/build_site.py            # its-2005-all-over-again-v3.md -> index.html
 ```
 
-Footnotes come from the Notes section of the markdown. `receipts.json` and
-`receipts.html` are an older research dataset; the page does not use them, and some
-of their links are dead (refs 6, 11, 25, 26).
+Footnotes come from the Notes section of the markdown. `receipts.json` is an
+older research dataset; the page does not use it, and some of its links are dead
+(refs 6, 11, 25, 26).
