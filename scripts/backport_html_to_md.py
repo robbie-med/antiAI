@@ -5,8 +5,7 @@ index.html is a generated file. When it gets edited in place (e.g. on GitHub),
 the .md falls behind and the next build silently reverts the edits. This walks
 the <article> back into markdown so the source becomes authoritative again.
 
-The Notes section is preserved verbatim from the existing .md — it never
-appears in <article>, so there is nothing to recover for it.
+The footnotes in <section class="notes"> are recovered too.
 
     python3 scripts/backport_html_to_md.py [--check]
 
@@ -32,13 +31,13 @@ def inline(s):
     held = []
 
     def marks(m):
-        refs = re.findall(r'data-ref="(\d+)"', m.group(1))
+        refs = re.findall(r'href="#fn(\d+)"', m.group(1))
         if not refs:
             return ""
         held.append("<sup>" + ",".join(f"[{r}](#fn{r})" for r in refs) + "</sup>")
         return f"\x00SUP{len(held) - 1}\x00"
 
-    s = re.sub(r'<span class="marks">(.*?)</span>', marks, s, flags=re.S)
+    s = re.sub(r"<sup>(.*?)</sup>", marks, s, flags=re.S)
     s = re.sub(r"<strong>(.*?)</strong>", r"**\1**", s, flags=re.S)
     s = re.sub(r"<b>(.*?)</b>", r"**\1**", s, flags=re.S)
     s = re.sub(r"<(?:em|i)>(.*?)</(?:em|i)>", r"*\1*", s, flags=re.S)
@@ -83,16 +82,24 @@ def html_to_md_body(doc):
     return blocks
 
 
+def html_to_md_notes(doc):
+    sec = re.search(r'<section class="notes">(.*?)</section>', doc, re.S).group(1)
+    sec = re.sub(r'<a class="back".*?</a>', "", sec, flags=re.S)
+    items = re.findall(r'<li id="fn(\d+)">(.*?)(?:</li>|(?=<li)|(?=</ol>))', sec, re.S)
+    if not items:
+        sys.exit("no footnotes found in index.html; aborting")
+    return "\n\n".join(
+        f'<a name="fn{n}"></a>{n}. ' + inline(t).replace("\n", " ") for n, t in items
+    )
+
+
 def main():
     check = "--check" in sys.argv
     doc = HTML.read_text()
     old = MD.read_text()
 
     title = re.search(r"\A(#\s+.*?)\n", old).group(1)
-    notes = old.split("### Notes", 1)
-    if len(notes) != 2:
-        sys.exit("could not find '### Notes' in the markdown; aborting")
-    tail = "### Notes" + notes[1]
+    tail = "### Notes\n\n" + html_to_md_notes(doc) + "\n"
 
     body = html_to_md_body(doc)
     new = title + "\n\n" + "\n\n".join(body) + "\n\n---\n\n" + tail

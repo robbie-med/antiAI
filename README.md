@@ -8,7 +8,7 @@ CMS is using to formalize the response on a published timetable.
 
 The long-form essay is **"It's 2005 All Over Again"** (v2). Its source material lives
 here, structured for the web page **antiAI.robbiemed.org** — an article that is also a
-receipts tool (every source inline, no navigation).
+receipts tool (numbered footnotes).
 
 ## Layout
 
@@ -53,9 +53,10 @@ underway. Both quotes used in the essay are **verbatim** (see `sources/VERIFICAT
 
 ```bash
 cd ~/Projects/antiAI
-python3 scripts/build_receipts.py        # essay → receipts.json
-python3 scripts/build_receipts_page.py   # receipts.json → receipts.html
+python3 scripts/backport_html_to_md.py   # first: pull in any edits made to index.html on GitHub
+python3 scripts/build_site.py            # its-2005-all-over-again-v3.md -> index.html
 ```
 
-The essay source is read from the cached document path in `scripts/build_receipts.py` —
-update that path if the essay moves.
+Footnotes come from the Notes section of the markdown. `receipts.json` and
+`receipts.html` are an older research dataset; the page does not use them, and some
+of their links are dead (refs 6, 11, 25, 26).
