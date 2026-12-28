@@ -124,7 +124,7 @@ And that's just the recording. What about everything they can count in it? How l
 
 People are already thinking about using them. One group has built a tool that listens to visits and gives clinicians feedback on things like interruptions. A scientist they interviewed wanted to know how many silences there were and how long they lasted, and the authors suggest learning from call centers.<sup>[36](#fn36)</sup> The authors of another paper want to use the transcripts to audit us, and admit this is a slippery slope to workplace surveillance.<sup>[37](#fn37)</sup>
 
-Oh, and of course patients may have no right to see stats derived from recordings of their own conversations, once those stats are part of your performance evaluation.<sup>[38](#fn38)</sup> So I guess we already decided it's not medical data after all.
+Oh, and of course patients may have no right to see stats derived from recordings of their own conversations, once those stats are part of your performance evaluation.<sup>[38](#fn38)</sup> So I guess we already decided it's not *their* medical data after all.
 
 The recording isn't the same object as your note, either. Your note is curated. You chose every word, you left things out on purpose, and the patient knows a note is being written. The audio is uncurated. It has what the patient said before she thought better of it, the tremor, the things you deliberately kept out of the chart because you judged it didn't belong there--because they didn't. That was the one part of the visit that could never be reconstructed from the record.
 
